@@ -1,3 +1,13 @@
+<a href="https://gitascii.com">
+  <img
+    src="https://gitascii.com/api/subrotokumar?v=1788198309842"
+    alt="GitAscii Widget"
+    width="100%"
+  />
+</a>
+
+-- 
+
 ![](./assets/banner.png)
 
 <details open>
