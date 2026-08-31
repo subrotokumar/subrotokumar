@@ -1,14 +1,6 @@
-<a href="https://gitascii.com">
-  <img
-    src="https://gitascii.com/api/subrotokumar?v=1788198309842"
-    alt="GitAscii Widget"
-    width="100%"
-  />
-</a>
+<img src="./assets/terminal-galaxy.svg" width="100%">
 
--- 
-
-![](./assets/banner.png)
+<!-- ![](./assets/banner.png)
 
 <details open>
   <summary><strong>ABOUT</strong></summary>
@@ -47,5 +39,5 @@
 </p>
 </details>
 -->
-
-<h2 align="center"> Show some ❤️ by starring some of the repositories! </h2>  
+<!-- 
+<h2 align="center"> Show some ❤️ by starring some of the repositories! </h2>  -->
