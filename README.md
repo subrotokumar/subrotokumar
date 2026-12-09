@@ -1,4 +1,4 @@
-<img src="./assets/terminal-galaxy.svg" width="100%">
+<img src="./assets/fastfetch.svg" width="100%">
 
 <!-- ![](./assets/banner.png)
 
