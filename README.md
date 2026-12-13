@@ -1,4 +1,6 @@
+<a href="https://subrotokumar.dev">
 <img src="./assets/fastfetch.svg" width="100%">
+</a>
 
 <!-- ![](./assets/banner.png)
 
